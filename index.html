@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="KodaLab — Estudio de software a medida, páginas web de alta conversión y automatización con IA para empresas." />
+  <meta name="theme-color" content="#050505" />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <title>KodaLab — Software a medida &amp; Automatización con IA</title>
+
+  <!-- Google Fonts: Space Grotesk, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- =========================================================
+       HEADER — NAVEGACIÓN FIJA
+       ========================================================= -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <!-- Izquierda: Logo (logo.png con respaldo SVG limpio) + Marca -->
+      <a href="#top" class="brand" aria-label="KodaLab Inicio">
+        <!--
+          Cuando guardes logo.png en esta misma carpeta, aparecerá automáticamente.
+          Mientras no exista, se oculta sin icono roto y se muestra el isotipo SVG.
+        -->
+        <img
+          src="logo.png"
+          alt="KodaLab"
+          class="brand__img"
+          width="30"
+          height="30"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';"
+        />
+        <span class="brand__fallback" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="0.75" y="0.75" width="20.5" height="20.5" stroke="currentColor" stroke-width="1.4" />
+            <path d="M6.5 5.5V16.5M6.5 11L13.5 5.5M9.5 8.7L15.5 16.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="square" />
+          </svg>
+        </span>
+        <span class="brand__name">KODALAB</span>
+      </a>
+
+      <!-- Centro: Enlaces limpios -->
+      <nav class="main-nav" aria-label="Navegación principal">
+        <ul class="main-nav__list">
+          <li><a href="#servicios" class="main-nav__link">Servicios</a></li>
+          <li><a href="#laboratorio" class="main-nav__link">Laboratorio</a></li>
+          <li><a href="#proceso" class="main-nav__link">Proceso</a></li>
+        </ul>
+      </nav>
+
+      <!-- Derecha: CTA + Botón Menú Móvil -->
+      <div class="header-actions">
+        <a
+          href="#contacto"
+          class="btn btn--primary btn--sm"
+          data-wa-link
+          data-wa-message="Hola KodaLab, quiero cotizar un proyecto de software o automatización para mi negocio."
+        >
+          Cotizar proyecto <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+          aria-label="Abrir menú de navegación"
+        >
+          <span class="menu-toggle__bars" aria-hidden="true">
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú Móvil -->
+    <nav class="mobile-nav" id="mobileNav" aria-label="Navegación móvil" hidden>
+      <div class="container mobile-nav__inner">
+        <a href="#servicios" class="mobile-nav__link">
+          <span>Servicios</span>
+          <span class="mono">01</span>
+        </a>
+        <a href="#laboratorio" class="mobile-nav__link">
+          <span>Laboratorio</span>
+          <span class="mono">02</span>
+        </a>
+        <a href="#proceso" class="mobile-nav__link">
+          <span>Proceso</span>
+          <span class="mono">03</span>
+        </a>
+        <a href="#contacto" class="mobile-nav__link">
+          <span>Contacto</span>
+          <span class="mono">04</span>
+        </a>
+        <div class="mobile-nav__cta">
+          <a
+            href="#contacto"
+            class="btn btn--primary btn--full"
+            data-wa-link
+            data-wa-message="Hola KodaLab, quiero cotizar un proyecto de software o automatización para mi negocio."
+          >
+            Cotizar proyecto <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         HERO — EDITORIAL ASIMÉTRICO (ARRIBA DEL PLIEGUE)
+         ========================================================= -->
+    <section class="hero section-border" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-top reveal">
+          <h1 id="hero-title" class="hero-title">
+            Construimos el software que opera tu negocio en piloto automático.
+          </h1>
+        </div>
+
+        <div class="hero-bottom reveal">
+          <div class="hero-bottom__left">
+            <p class="hero-subtitle">
+              Diseñamos páginas web de alta conversión, sistemas a medida y automatizaciones con IA
+              para empresas que quieren dejar de perder tiempo y ventas en procesos manuales.
+            </p>
+
+            <div class="hero-actions">
+              <a
+                href="#contacto"
+                class="btn btn--primary"
+                data-wa-link
+                data-wa-message="Hola KodaLab, quiero hablar sobre un proyecto para mi empresa."
+              >
+                Hablar por WhatsApp
+              </a>
+              <a href="#laboratorio" class="link-secondary">
+                Ver qué construimos <span aria-hidden="true">&darr;</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-bottom__right">
+            <div class="availability">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span class="availability__text">Disponibles para nuevos proyectos</span>
+            </div>
+            <dl class="hero-facts">
+              <div class="hero-fact">
+                <dt class="mono">Enfoque</dt>
+                <dd>Web, software interno y automatización</dd>
+              </div>
+              <div class="hero-fact">
+                <dt class="mono">Ritmo</dt>
+                <dd>Entregas funcionales cada semana</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         01 / SERVICIOS — GRILLA ESTRUCTURAL DE 3 COLUMNAS
+         ========================================================= -->
+    <section id="servicios" class="section section-border" aria-labelledby="servicios-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="section-header__left">
+            <span class="mono section-kicker">01 — Servicios</span>
+            <h2 id="servicios-title" class="section-title">Qué construimos</h2>
+          </div>
+          <p class="section-lead">
+            Sistemas diseñados alrededor de cómo vende y opera tu empresa, sin plantillas infladas ni funciones que nadie usa.
+          </p>
+        </header>
+
+        <div class="services-grid">
+          <!-- Servicio 01 -->
+          <article class="service-card reveal">
+            <div class="service-card__top">
+              <span class="mono service-index">01</span>
+              <svg class="service-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="2" y="3.5" width="20" height="17" stroke="currentColor" stroke-width="1.2" />
+                <line x1="2" y1="8.5" x2="22" y2="8.5" stroke="currentColor" stroke-width="1.2" />
+                <path d="M8 16.5L16 11.5M16 11.5H11.5M16 11.5V16" stroke="currentColor" stroke-width="1.2" stroke-linecap="square" />
+              </svg>
+            </div>
+
+            <h3 class="service-card__title">Web y conversión</h3>
+            <p class="service-card__desc">
+              Páginas web rápidas y catálogos conectados directo a WhatsApp para convertir visitas en clientes.
+            </p>
+
+            <ul class="service-card__tags mono">
+              <li>Sitios rápidos</li>
+              <li>Catálogos</li>
+              <li>WhatsApp directo</li>
+            </ul>
+          </article>
+
+          <!-- Servicio 02 -->
+          <article class="service-card reveal">
+            <div class="service-card__top">
+              <span class="mono service-index">02</span>
+              <svg class="service-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="2.5" y="2.5" width="7.5" height="7.5" stroke="currentColor" stroke-width="1.2" />
+                <rect x="14" y="2.5" width="7.5" height="7.5" stroke="currentColor" stroke-width="1.2" />
+                <rect x="2.5" y="14" width="7.5" height="7.5" stroke="currentColor" stroke-width="1.2" />
+                <rect x="14" y="14" width="7.5" height="7.5" stroke="currentColor" stroke-width="1.2" />
+                <line x1="10" y1="6.25" x2="14" y2="6.25" stroke="currentColor" stroke-width="1.2" />
+                <line x1="6.25" y1="10" x2="6.25" y2="14" stroke="currentColor" stroke-width="1.2" />
+                <line x1="17.75" y1="10" x2="17.75" y2="14" stroke="currentColor" stroke-width="1.2" />
+              </svg>
+            </div>
+
+            <h3 class="service-card__title">Software a medida</h3>
+            <p class="service-card__desc">
+              Sistemas de agendamiento, pedidos, inventarios y paneles administrativos diseñados para la operación real del negocio.
+            </p>
+
+            <ul class="service-card__tags mono">
+              <li>Pedidos y stock</li>
+              <li>Agendamiento</li>
+              <li>Paneles internos</li>
+            </ul>
+          </article>
+
+          <!-- Servicio 03 -->
+          <article class="service-card reveal">
+            <div class="service-card__top">
+              <span class="mono service-index">03</span>
+              <svg class="service-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="6" cy="6.5" r="2.5" stroke="currentColor" stroke-width="1.2" />
+                <circle cx="18" cy="6.5" r="2.5" stroke="currentColor" stroke-width="1.2" />
+                <circle cx="12" cy="18" r="2.5" stroke="currentColor" stroke-width="1.2" />
+                <line x1="8.5" y1="6.5" x2="15.5" y2="6.5" stroke="currentColor" stroke-width="1.2" />
+                <line x1="7.2" y1="8.7" x2="10.8" y2="15.8" stroke="currentColor" stroke-width="1.2" />
+                <line x1="16.8" y1="8.7" x2="13.2" y2="15.8" stroke="currentColor" stroke-width="1.2" />
+              </svg>
+            </div>
+
+            <h3 class="service-card__title">Automatización e IA</h3>
+            <p class="service-card__desc">
+              Asistentes 24/7 para WhatsApp e Instagram, captura de clientes y flujos automáticos sin intervención manual.
+            </p>
+
+            <ul class="service-card__tags mono">
+              <li>Asistentes 24/7</li>
+              <li>WhatsApp e IG</li>
+              <li>Flujos sin fricción</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         02 / EL LABORATORIO — FICHAS TÉCNICAS DE PRODUCTOS
+         ========================================================= -->
+    <section id="laboratorio" class="section section-border" aria-labelledby="laboratorio-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="section-header__left">
+            <span class="mono section-kicker">02 — El Laboratorio</span>
+            <h2 id="laboratorio-title" class="section-title">Sistemas en desarrollo</h2>
+          </div>
+          <p class="section-lead">
+            Tres productos propios que estamos construyendo para resolver cuellos de botella reales. Disponibles para implementación temprana.
+          </p>
+        </header>
+
+        <!--
+          Para actualizar cuando estén listos:
+          1. Reemplaza el contenido de .project-preview por <img src="captura.jpg" alt="..." class="project-img">
+          2. Actualiza .project-status a "En producción"
+          3. Cambia el href del botón inferior por el enlace del demo o caso de estudio.
+        -->
+        <div class="lab-grid">
+          <!-- Proyecto 01 -->
+          <article class="project-card reveal">
+            <div class="project-card__meta mono">
+              <span class="project-id">PRJ—01</span>
+              <span class="project-status">En desarrollo · Q1</span>
+            </div>
+
+            <div class="project-preview" aria-hidden="true">
+              <svg class="project-wireframe" viewBox="0 0 320 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Teléfono QR -->
+                <rect x="24" y="28" width="76" height="114" stroke="#2F2F2F" stroke-width="1" fill="#0A0A0A" />
+                <line x1="36" y1="44" x2="64" y2="44" stroke="#555555" stroke-width="1" />
+                <rect x="36" y="56" width="52" height="22" stroke="#3A3A3A" stroke-width="1" />
+                <line x1="42" y1="67" x2="72" y2="67" stroke="#8A8A8A" stroke-width="1" />
+                <rect x="36" y="84" width="52" height="22" stroke="#3A3A3A" stroke-width="1" />
+                <line x1="42" y1="95" x2="68" y2="95" stroke="#555555" stroke-width="1" />
+                <rect x="36" y="116" width="52" height="14" fill="#FFFFFF" />
+                <!-- Conector -->
+                <line x1="100" y1="85" x2="132" y2="85" stroke="#3F3F3F" stroke-width="1" stroke-dasharray="3 3" />
+                <path d="M128 81L133 85L128 89" stroke="#8A8A8A" stroke-width="1" />
+                <!-- Pantalla Cocina -->
+                <rect x="136" y="24" width="160" height="122" stroke="#2F2F2F" stroke-width="1" fill="#0A0A0A" />
+                <line x1="136" y1="42" x2="296" y2="42" stroke="#222222" stroke-width="1" />
+                <circle cx="148" cy="33" r="2.5" fill="#22C55E" />
+                <line x1="158" y1="33" x2="206" y2="33" stroke="#555555" stroke-width="1" />
+                <!-- Comandas -->
+                <rect x="146" y="52" width="42" height="82" stroke="#333333" stroke-width="1" />
+                <line x1="152" y1="64" x2="178" y2="64" stroke="#8A8A8A" stroke-width="1" />
+                <line x1="152" y1="76" x2="180" y2="76" stroke="#444444" stroke-width="1" />
+                <line x1="152" y1="86" x2="174" y2="86" stroke="#444444" stroke-width="1" />
+
+                <rect x="195" y="52" width="42" height="82" stroke="#333333" stroke-width="1" />
+                <line x1="201" y1="64" x2="227" y2="64" stroke="#8A8A8A" stroke-width="1" />
+                <line x1="201" y1="76" x2="229" y2="76" stroke="#444444" stroke-width="1" />
+                <line x1="201" y1="86" x2="223" y2="86" stroke="#444444" stroke-width="1" />
+
+                <rect x="244" y="52" width="42" height="82" stroke="#FFFFFF" stroke-width="1" />
+                <line x1="250" y1="64" x2="276" y2="64" stroke="#FFFFFF" stroke-width="1" />
+                <line x1="250" y1="76" x2="278" y2="76" stroke="#666666" stroke-width="1" />
+                <line x1="250" y1="86" x2="270" y2="86" stroke="#666666" stroke-width="1" />
+              </svg>
+            </div>
+
+            <div class="project-card__body">
+              <span class="mono project-cat">Restaurantes</span>
+              <h3 class="project-title">Sistema QR &amp; Cocina en Vivo</h3>
+              <p class="project-desc">
+                Pedidos desde la mesa directo a la pantalla de cocina en tiempo real. Sin comandas perdidas ni demoras en horas pico.
+              </p>
+            </div>
+
+            <div class="project-card__footer">
+              <a
+                href="#contacto"
+                class="project-link mono"
+                data-wa-link
+                data-wa-message="Hola KodaLab, quiero conocer más sobre el Sistema QR y Cocina en Vivo (PRJ-01)."
+              >
+                Solicitar acceso anticipado <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Proyecto 02 -->
+          <article class="project-card reveal">
+            <div class="project-card__meta mono">
+              <span class="project-id">PRJ—02</span>
+              <span class="project-status">En desarrollo · Q1</span>
+            </div>
+
+            <div class="project-preview" aria-hidden="true">
+              <svg class="project-wireframe" viewBox="0 0 320 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Tablero Kanban -->
+                <rect x="24" y="24" width="174" height="122" stroke="#2F2F2F" stroke-width="1" fill="#0A0A0A" />
+                <line x1="82" y1="24" x2="82" y2="146" stroke="#1E1E1E" stroke-width="1" />
+                <line x1="140" y1="24" x2="140" y2="146" stroke="#1E1E1E" stroke-width="1" />
+                <rect x="32" y="36" width="42" height="24" stroke="#3F3F3F" stroke-width="1" />
+                <rect x="32" y="68" width="42" height="24" stroke="#2F2F2F" stroke-width="1" />
+                <rect x="90" y="36" width="42" height="24" stroke="#555555" stroke-width="1" />
+                <rect x="90" y="68" width="42" height="24" stroke="#3F3F3F" stroke-width="1" />
+                <rect x="148" y="36" width="42" height="30" stroke="#FFFFFF" stroke-width="1" />
+                <!-- Conector -->
+                <line x1="198" y1="85" x2="224" y2="85" stroke="#3F3F3F" stroke-width="1" stroke-dasharray="3 3" />
+                <path d="M220 81L225 85L220 89" stroke="#8A8A8A" stroke-width="1" />
+                <!-- Cotización PDF -->
+                <rect x="228" y="24" width="68" height="122" stroke="#555555" stroke-width="1" fill="#0A0A0A" />
+                <line x1="238" y1="40" x2="268" y2="40" stroke="#FFFFFF" stroke-width="1.2" />
+                <line x1="238" y1="56" x2="286" y2="56" stroke="#3F3F3F" stroke-width="1" />
+                <line x1="238" y1="68" x2="286" y2="68" stroke="#3F3F3F" stroke-width="1" />
+                <line x1="238" y1="80" x2="274" y2="80" stroke="#3F3F3F" stroke-width="1" />
+                <line x1="238" y1="100" x2="286" y2="100" stroke="#222222" stroke-width="1" />
+                <rect x="238" y="114" width="48" height="18" stroke="#8A8A8A" stroke-width="1" />
+              </svg>
+            </div>
+
+            <div class="project-card__body">
+              <span class="mono project-cat">Ventas</span>
+              <h3 class="project-title">CRM Visual + Cotizador IA</h3>
+              <p class="project-desc">
+                Pipeline Kanban con generación automática de cotizaciones en PDF para cerrar oportunidades sin perder horas editando documentos.
+              </p>
+            </div>
+
+            <div class="project-card__footer">
+              <a
+                href="#contacto"
+                class="project-link mono"
+                data-wa-link
+                data-wa-message="Hola KodaLab, quiero conocer más sobre el CRM Visual + Cotizador IA (PRJ-02)."
+              >
+                Solicitar acceso anticipado <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Proyecto 03 -->
+          <article class="project-card reveal">
+            <div class="project-card__meta mono">
+              <span class="project-id">PRJ—03</span>
+              <span class="project-status">En desarrollo · Q1</span>
+            </div>
+
+            <div class="project-preview" aria-hidden="true">
+              <svg class="project-wireframe" viewBox="0 0 320 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Mensaje / Audio -->
+                <rect x="24" y="42" width="94" height="36" stroke="#3F3F3F" stroke-width="1" fill="#0A0A0A" />
+                <line x1="38" y1="60" x2="38" y2="54" stroke="#666666" stroke-width="1.2" />
+                <line x1="46" y1="66" x2="46" y2="50" stroke="#FFFFFF" stroke-width="1.2" />
+                <line x1="54" y1="70" x2="54" y2="48" stroke="#FFFFFF" stroke-width="1.2" />
+                <line x1="62" y1="64" x2="62" y2="52" stroke="#8A8A8A" stroke-width="1.2" />
+                <line x1="70" y1="68" x2="70" y2="49" stroke="#666666" stroke-width="1.2" />
+                <line x1="78" y1="62" x2="78" y2="55" stroke="#555555" stroke-width="1.2" />
+                <line x1="86" y1="60" x2="104" y2="60" stroke="#3F3F3F" stroke-width="1" />
+
+                <rect x="24" y="88" width="94" height="36" stroke="#2A2A2A" stroke-width="1" fill="#0A0A0A" />
+                <line x1="36" y1="101" x2="104" y2="101" stroke="#444444" stroke-width="1" />
+                <line x1="36" y1="112" x2="84" y2="112" stroke="#333333" stroke-width="1" />
+
+                <!-- Conector -->
+                <line x1="118" y1="85" x2="148" y2="85" stroke="#3F3F3F" stroke-width="1" stroke-dasharray="3 3" />
+                <path d="M144 81L149 85L144 89" stroke="#8A8A8A" stroke-width="1" />
+
+                <!-- Orden estructurada + Inventario -->
+                <rect x="152" y="24" width="144" height="122" stroke="#2F2F2F" stroke-width="1" fill="#0A0A0A" />
+                <line x1="164" y1="42" x2="232" y2="42" stroke="#FFFFFF" stroke-width="1.2" />
+                <line x1="256" y1="42" x2="284" y2="42" stroke="#666666" stroke-width="1" />
+                <line x1="152" y1="56" x2="296" y2="56" stroke="#1E1E1E" stroke-width="1" />
+                <line x1="164" y1="74" x2="244" y2="74" stroke="#666666" stroke-width="1" />
+                <line x1="262" y1="74" x2="284" y2="74" stroke="#8A8A8A" stroke-width="1" />
+                <line x1="152" y1="90" x2="296" y2="90" stroke="#1E1E1E" stroke-width="1" />
+                <line x1="164" y1="108" x2="230" y2="108" stroke="#555555" stroke-width="1" />
+                <line x1="262" y1="108" x2="284" y2="108" stroke="#8A8A8A" stroke-width="1" />
+                <line x1="152" y1="122" x2="296" y2="122" stroke="#1E1E1E" stroke-width="1" />
+                <circle cx="168" cy="134" r="2.5" fill="#22C55E" />
+                <line x1="178" y1="134" x2="242" y2="134" stroke="#8A8A8A" stroke-width="1" />
+              </svg>
+            </div>
+
+            <div class="project-card__body">
+              <span class="mono project-cat">Comercio</span>
+              <h3 class="project-title">Asistente de Pedidos por Voz/Texto con IA</h3>
+              <p class="project-desc">
+                Convierte notas de voz y mensajes desordenados en órdenes limpias y actualiza tu inventario automáticamente.
+              </p>
+            </div>
+
+            <div class="project-card__footer">
+              <a
+                href="#contacto"
+                class="project-link mono"
+                data-wa-link
+                data-wa-message="Hola KodaLab, quiero conocer más sobre el Asistente de Pedidos por Voz/Texto con IA (PRJ-03)."
+              >
+                Solicitar acceso anticipado <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         03 / CÓMO TRABAJAMOS — 3 PASOS EN HORIZONTAL
+         ========================================================= -->
+    <section id="proceso" class="section section-border" aria-labelledby="proceso-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="section-header__left">
+            <span class="mono section-kicker">03 — Proceso</span>
+            <h2 id="proceso-title" class="section-title">Cómo trabajamos</h2>
+          </div>
+          <p class="section-lead">
+            Tres pasos directos desde entender el cuello de botella hasta dejar el sistema operando en tu negocio.
+          </p>
+        </header>
+
+        <ol class="process-grid">
+          <li class="process-step reveal">
+            <span class="process-num mono">01</span>
+            <h3 class="process-step__title">Diagnóstico</h3>
+            <p class="process-step__desc">
+              Entendemos dónde pierdes tiempo o ventas en una llamada o chat de 15 min.
+            </p>
+          </li>
+
+          <li class="process-step reveal">
+            <span class="process-num mono">02</span>
+            <h3 class="process-step__title">Desarrollo ágil</h3>
+            <p class="process-step__desc">
+              Construimos la solución en entregas rápidas para que veas avances reales cada semana.
+            </p>
+          </li>
+
+          <li class="process-step reveal">
+            <span class="process-num mono">03</span>
+            <h3 class="process-step__title">Despliegue y soporte</h3>
+            <p class="process-step__desc">
+              Lanzamos el sistema funcionando y te acompañamos en la puesta en marcha.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         04 / CONTACTO DIRECTO A WHATSAPP (SIN BACKEND)
+         ========================================================= -->
+    <section id="contacto" class="section section-border" aria-labelledby="contacto-title">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <span class="mono section-kicker">04 — Contacto</span>
+            <h2 id="contacto-title" class="contact-title">
+              Hablemos de lo que necesita tu operación.
+            </h2>
+            <p class="contact-lead">
+              Déjanos estos datos básicos. Al enviar, abrimos WhatsApp con tu mensaje listo para conversar directamente con el equipo, sin intermediarios.
+            </p>
+          </div>
+
+          <form class="contact-form reveal" id="whatsappForm" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="clientName" class="form-label mono">Nombre *</label>
+                <input
+                  type="text"
+                  id="clientName"
+                  name="clientName"
+                  class="form-input"
+                  placeholder="Tu nombre"
+                  autocomplete="name"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="businessType" class="form-label mono">Tipo de negocio *</label>
+                <input
+                  type="text"
+                  id="businessType"
+                  name="businessType"
+                  class="form-input"
+                  placeholder="Ej. Restaurante, clínica, tienda"
+                  required
+                />
+              </div>
+            </div>
+
+            <fieldset class="form-field">
+              <legend class="form-label mono">Qué necesitas *</legend>
+              <div class="chip-group" id="serviceChips" role="group" aria-label="Tipo de solución">
+                <button type="button" class="chip" data-value="Página Web" aria-pressed="false">Página Web</button>
+                <button type="button" class="chip" data-value="Sistema a medida" aria-pressed="false">Sistema a medida</button>
+                <button type="button" class="chip" data-value="Automatización con IA" aria-pressed="false">Automatización con IA</button>
+                <button type="button" class="chip" data-value="Otro" aria-pressed="false">Otro</button>
+              </div>
+            </fieldset>
+
+            <div class="form-field">
+              <label for="clientMessage" class="form-label mono">Mensaje breve (opcional)</label>
+              <textarea
+                id="clientMessage"
+                name="clientMessage"
+                class="form-input form-textarea"
+                rows="3"
+                placeholder="Cuéntanos qué proceso quieres mejorar o automatizar."
+              ></textarea>
+            </div>
+
+            <p class="form-feedback" id="formFeedback" role="alert" aria-live="polite"></p>
+
+            <div class="form-submit-row">
+              <button type="submit" class="btn btn--primary btn--lg">
+                Enviar por WhatsApp <span class="arrow" aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER ARQUITECTÓNICO
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#top" class="brand brand--footer">
+            <img src="logo.png" alt="KodaLab" class="brand__img brand__img--footer" width="28" height="28" />
+            <span class="brand__name">KODALAB</span>
+          </a>
+          <p class="footer-tagline">
+            Software a medida, web de alta conversión y automatización con IA.
+          </p>
+        </div>
+
+        <div class="footer-columns">
+          <div class="footer-col">
+            <span class="mono footer-col__title">Secciones</span>
+            <ul class="footer-links">
+              <li><a href="#servicios">Servicios</a></li>
+              <li><a href="#laboratorio">Laboratorio</a></li>
+              <li><a href="#proceso">Proceso</a></li>
+              <li><a href="#contacto">Contacto</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <span class="mono footer-col__title">Redes</span>
+            <ul class="footer-links">
+              <!-- Reemplaza los enlaces por tus perfiles reales -->
+              <li><a href="https://instagram.com/kodalab" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">&nearr;</span></a></li>
+              <li><a href="https://tiktok.com/@kodalab" target="_blank" rel="noopener noreferrer">TikTok <span aria-hidden="true">&nearr;</span></a></li>
+              <li>
+                <a
+                  href="#contacto"
+                  data-wa-link
+                  data-wa-message="Hola KodaLab, vengo desde su página web y quiero conversar sobre un proyecto."
+                >
+                  WhatsApp <span aria-hidden="true">&nearr;</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom mono">
+        <span>&copy; 2026 KodaLab</span>
+        <span>Todos los derechos reservados</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       BOTÓN FLOTANTE DISCRETO A WHATSAPP (MONOCROMÁTICO)
+       ========================================================= -->
+  <a
+    href="#contacto"
+    class="wa-float"
+    aria-label="Escribir a KodaLab por WhatsApp"
+    data-wa-link
+    data-wa-message="Hola KodaLab, quiero información sobre sus servicios de software y automatización."
+  >
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path
+        d="M20.5 11.6C20.5 16.3 16.7 20.1 12 20.1C10.5 20.1 9.1 19.7 7.9 19L3.5 20.3L4.8 16.1C4 14.8 3.5 13.3 3.5 11.6C3.5 6.9 7.3 3.1 12 3.1C16.7 3.1 20.5 6.9 20.5 11.6Z"
+        stroke="currentColor"
+        stroke-width="1.5"
+        stroke-linejoin="miter"
+      />
+      <path
+        d="M9.4 8.8C9.2 8.4 9 8.4 8.8 8.4H8.3C8.1 8.4 7.8 8.5 7.6 8.8C7.4 9.1 6.8 9.6 6.8 10.8C6.8 12 7.6 13.1 7.7 13.3C7.9 13.5 9.4 15.9 11.8 16.8C13.8 17.6 14.2 17.4 14.6 17.4C15 17.3 16 16.8 16.2 16.2C16.4 15.6 16.4 15.1 16.3 15C16.2 14.9 16 14.8 15.7 14.7C15.4 14.5 14.2 13.9 14 13.9C13.8 13.8 13.6 13.8 13.4 14C13.3 14.2 12.8 14.8 12.7 14.9C12.5 15.1 12.4 15.1 12.1 14.9C11.8 14.8 10.9 14.5 9.9 13.6C9.1 12.9 8.6 12 8.4 11.7C8.3 11.4 8.4 11.3 8.5 11.1C8.7 11 8.8 10.8 9 10.6C9.1 10.5 9.2 10.3 9.3 10.1C9.4 9.9 9.3 9.7 9.3 9.6C9.2 9.4 8.9 8.6 9.4 8.8Z"
+        fill="currentColor"
+      />
+    </svg>
+    <span class="wa-float__label mono">WhatsApp</span>
+  </a>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
