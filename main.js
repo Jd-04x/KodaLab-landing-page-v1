@@ -2,7 +2,7 @@
  * KodaLab — Interacciones y enlace directo a WhatsApp
  * Cambia el número abajo (código de país + número sin espacios ni "+").
  */
-const WHATSAPP_NUMBER = "573000000000";
+const WHATSAPP_NUMBER = "573176591303";
 
 (() => {
   "use strict";
